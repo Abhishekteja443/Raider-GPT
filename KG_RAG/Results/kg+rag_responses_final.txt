@@ -1,0 +1,1117 @@
+================================================================================
+QUERY 1
+================================================================================
+
+CQ01: What colleges, schools, and branch campuses make up Wright State University, and which departments belong to each college?
+
+RESPONSE:
+Wright State University is made up of six colleges, a medical school (Boonshoft School of Medicine), and a branch campus (Lake Campus) in Celina, Ohio. The School of Graduate Studies is also listed alongside the colleges. Here is the breakdown:
+
+**Colleges and Schools:**
+
+1. **Raj Soin College of Business**
+	* School of Finance, Accountancy, Management Information Systems, and Economics
+		+ Department of Economics
+		+ Department of Finance and Financial Services
+	* School of Supply Chain Management, Marketing, and Management
+		+ Department of Marketing & Entrepreneurship
+	* Department of Management and International Business
+2. **College of Engineering and Computer Science**
+	* Department of Biomedical, Industrial, and Human Factors Engineering
+	* Department of Computer Science and Engineering
+	* Department of Electrical Engineering
+	* Department of Mechanical and Materials Engineering
+3. **College of Health, Education, and Human Services**
+	* School of Education and Leadership
+		+ Leadership Studies in Education and Organizations Department
+		+ Teacher Education Department
+	* School of Health and Exercise Sciences
+		+ Department of Health and Exercise Science
+	* School of Nursing
+		+ Department of Nursing
+	* School of Professional Psychology
+	* School of Social Work and Human Services
+		+ Human Services Department
+		+ Social Work Department
+4. **College of Liberal Arts**
+	* School of Fine and Performing Arts
+	* School of Humanities and Cultural Studies
+	* School of Social Sciences and International Studies
+5. **College of Science and Mathematics**
+	* Department of Biochemistry and Molecular Biology
+	* Department of Biological Sciences
+	* Department of Biomedical Sciences
+	* Department of Chemistry
+	* Department of Mathematics and Statistics
+	* Department of Neuroscience, Cell Biology, and Physiology (NCBP) (shared with the Boonshoft School of Medicine)
+	* Department of Physics
+	* Department of Psychology
+6. **Boonshoft School of Medicine**
+	* Department of Biochemistry and Molecular Biology
+	* Department of Clinical Neurosciences
+	* Department of Dermatology
+	* Department of Emergency Medicine
+	* Department of Family Medicine
+	* Department of Geriatrics
+	* Department of Internal Medicine
+	* Department of Medical Education
+	* Department of Military & Veteran Affairs
+	* Department of Neuroscience, Cell Biology, and Physiology (NCBP)
+	* Department of Obstetrics and Gynecology (OB/GYN)
+	* Department of Orthopedic and Plastic Surgery
+	* Department of Pathology
+	* Department of Pediatrics
+	* Department of Pharmacology and Toxicology
+	* Department of Population and Public Health Sciences
+	* Department of Psychiatry
+	* Department of Surgery (General Surgery)
+	* Division of Aerospace Medicine
+7. **School of Graduate Studies**
+	* (Graduate-level school; no academic departments listed)
+
+**Branch Campus:**
+
+1. **Lake Campus** (Celina, Ohio)
+	* A 173-acre branch campus on the shore of Grand Lake St. Marys, about a 90-minute drive from the Dayton campus. It became a Wright State branch campus in 1969 (no separate academic departments listed).
+
+--------------------
+
+================================================================================
+QUERY 2
+================================================================================
+
+CQ02: Which academic department is responsible for a given degree program?
+
+RESPONSE:
+The department (or school/program) responsible for a degree program is the unit whose discipline matches the program. The mapping below groups degree programs by their responsible unit at Wright State University:
+
+**College of Science and Mathematics**
+* **Biochemistry and Molecular Biology** (Department of Biochemistry and Molecular Biology): Biochemistry and Molecular Biology, BS; Biochemistry and Molecular Biology, MS
+* **Biological Sciences** (Department of Biological Sciences): Biological Sciences, BA, BS, MS
+* **Chemistry** (Department of Chemistry): Chemistry, BA, BS, MS
+* **Mathematics and Statistics** (Department of Mathematics and Statistics): Mathematics, BA, BS, MS; Statistics, BS
+* **Physics** (Department of Physics): Physics, BA, BS, MS
+* **Psychology** (Department of Psychology): Psychology, BA, BS; Human Factors and Industrial/Organizational Psychology, MS and Ph.D.
+* **Neuroscience, Cell Biology, and Physiology** (Department of NCBP): Physiology and Neuroscience, BS; Physiology and Neuroscience, MS
+* **Interdisciplinary graduate programs** (program directors within the college): Microbiology and Immunology, MS; Biomedical Sciences Ph.D.; Environmental Sciences Ph.D.; Interdisciplinary Applied Science & Mathematics Ph.D.
+
+**College of Engineering and Computer Science**
+* **Biomedical, Industrial, and Human Factors Engineering**: Biomedical Engineering, BSBE and MSBME; Industrial and Systems Engineering, BSISE; Industrial and Human Factors Engineering, MSIHE
+* **Computer Science and Engineering**: Computer Science, BACS, BSCS, MS; Computer Engineering, BSCE and MSCE; Cyber Security, MSCS
+* **Electrical Engineering**: Electrical Engineering, BSEE and MSEE
+* **Mechanical and Materials Engineering**: Mechanical Engineering, BSME and MSME; Materials Science and Engineering, BSMSE and MSMSE
+
+**Raj Soin College of Business**
+* **School of Finance, Accountancy, Management Information Systems, and Economics**: Accountancy, BSB; Finance, BSB; Financial Services, BSB; Business Economics, BSB; Management Information Systems, BSB
+* **School of Supply Chain Management, Marketing, and Management**: Marketing, BSB; Entrepreneurship, BSB; Management, BSB; Human Resource Management, BSB; International Business, BSB; Supply Chain Management, BSB
+
+**College of Health, Education, and Human Services**
+* **School of Education and Leadership**: Elementary Education P-5, BSEd; Middle Childhood Education, BSEd; Intervention Specialist, BSEd (Teacher Education Department); Leadership Development, MS (Leadership Studies in Education and Organizations Department)
+* **School of Health and Exercise Sciences**: Sports Science, BSEd; Physical Education, MA; Athletic Training, MAT
+* **School of Nursing**: Nursing, BSN
+* **School of Social Work and Human Services**: Social Work, BA; Social Work, MASW (Social Work Department)
+
+**Boonshoft School of Medicine**
+* **Pharmacology and Toxicology**: Pharmacology and Toxicology, MS
+* **Population and Public Health Sciences / Public Health Program**: Public Health, MPH
+* **School of Medicine**: Medicine, MD
+
+**College of Liberal Arts**
+* **School of Humanities and Cultural Studies**: disciplines such as English, History, Philosophy, Religion and Modern Languages
+* **School of Social Sciences and International Studies**: disciplines such as Anthropology, Political Science, Sociology and Geography
+* **School of Fine and Performing Arts**: disciplines such as Art, Music, Theatre and Motion Pictures
+
+Interdisciplinary programs and certificates may involve more than one unit; the responsible unit's contact details are given in the university directory.
+
+--------------------
+
+================================================================================
+QUERY 3
+================================================================================
+
+CQ03: What is the physical location (building/room), phone number, and email contact for a given department or office?
+
+RESPONSE:
+Here are the physical locations, phone numbers, and email contacts for departments and offices at Wright State University, from the university directory:
+
+**Raj Soin College of Business**
+* **Raj Soin College of Business (Dean's Office)**
+	+ Location: 100 Rike Hall
+	+ Phone: 937-775-2437
+	+ Email: rscob-admin@wright.edu
+* **School of Finance, Accountancy, Management Information Systems, and Economics**
+	+ Location: 250 Rike Hall
+	+ Phone: 937-775-2895
+	+ Email: not listed
+* **School of Supply Chain Management, Marketing, and Management**
+	+ Location: 254 Rike Hall
+	+ Phone: 937-775-3047
+	+ Email: rscob-scmm@wright.edu
+* **M.B.A. Program**
+	+ Location: 110 Rike Hall
+	+ Phone: 937-775-2437
+	+ Email: mba@wright.edu
+* **Office of Career Management**
+	+ Location: 100 Rike Hall
+	+ Phone: 937-775-2437
+	+ Email: rscob-careers@wright.edu
+* **Center for Civics, Culture, and Workforce Development**
+	+ Location: not listed
+	+ Phone: not listed
+	+ Email: jason.anderson@wright.edu
+
+**College of Engineering and Computer Science**
+* **College of Engineering and Computer Science**
+	+ Location: 405 Russ Engineering Center
+	+ Phone: 937-775-5001
+	+ Email: cecs-dean@wright.edu
+* **Department of Biomedical, Industrial, and Human Factors Engineering**
+	+ Location: 207 Russ Engineering Center
+	+ Phone: 937-775-5044
+	+ Email: bie-dept@wright.edu
+* **Department of Computer Science and Engineering**
+	+ Location: 303 Russ Engineering Center
+	+ Phone: 937-775-5131
+	+ Email: cse-dept@wright.edu
+* **Department of Electrical Engineering**
+	+ Location: 311 Russ Engineering Center
+	+ Phone: 937-775-5037
+	+ Email: elec-egr@wright.edu
+* **Department of Mechanical and Materials Engineering**
+	+ Location: 209 Russ Engineering Center
+	+ Phone: 937-775-5040
+	+ Email: mme-dept@wright.edu
+* **Brandeberry Career Development Center**
+	+ Location: 280 Joshi Research Center
+	+ Phone: 937-775-4491
+	+ Email: mariann.boron@wright.edu
+
+**School of Graduate Studies**
+* **School of Graduate Studies**
+	+ Location: 350 University Hall
+	+ Phone: 937-775-2976
+	+ Email: wsugrad@wright.edu
+
+**College of Health, Education, and Human Services**
+* **College of Health, Education, and Human Services (Dean's Office)**
+	+ Location: 163 Millett Hall
+	+ Phone: 937-775-2821
+	+ Email: cheh-info@wright.edu
+* **School of Health and Exercise Sciences**
+	+ Location: 270 Millett Hall
+	+ Phone: 937-775-3223
+	+ Email: cheh-knh@wright.edu
+* **School of Nursing**
+	+ Location: 225 Millett Hall
+	+ Phone: 937-775-3132
+	+ Email: nursing@wright.edu
+* **School of Professional Psychology**
+	+ Location: 325 Millett Hall
+	+ Phone: 937-775-3490
+	+ Email: sopp@wright.edu
+* **Human Services Department**
+	+ Location: 370 Millett Hall
+	+ Phone: 937-775-2075
+	+ Email: cheh-hs@wright.edu
+* **Social Work Department**
+	+ Location: 370 Millett Hall
+	+ Phone: 937-775-2751
+	+ Email: social_work@wright.edu
+* **Teacher Education Department**
+	+ Location: 470 Millett Hall
+	+ Phone: 937-775-2677
+	+ Email: cheh-ted@wright.edu
+
+**College of Liberal Arts**
+* **College of Liberal Arts**
+	+ Location: 114 Allyn Hall
+	+ Phone: 937-775-2225
+	+ Email: liberalarts@wright.edu
+
+**College of Science and Mathematics**
+* **College of Science and Mathematics**
+	+ Location: 134 Oelman Hall
+	+ Phone: 937-775-2611
+	+ Email: cosm@wright.edu
+* **Department of Biochemistry and Molecular Biology**
+	+ Location: 162 Matthew O. Diggs III Laboratory
+	+ Phone: 937-775-3041
+	+ Email: bmb@wright.edu
+* **Department of Biological Sciences**
+	+ Location: 235A Biological Sciences
+	+ Phone: 937-775-2655
+	+ Email: biology@wright.edu
+* **Department of Chemistry**
+	+ Location: 202 Oelman Hall
+	+ Phone: 937-775-2855
+	+ Email: chemistry@wright.edu
+* **Department of Neuroscience, Cell Biology, and Physiology**
+	+ Location: 143 Biological Sciences II
+	+ Phone: 937-775-2360 (administrative); 937-775-4496 (academic)
+	+ Email: ncbp@wright.edu
+* **Department of Physics**
+	+ Location: 248 Fawcett Hall
+	+ Phone: 937-775-2955
+	+ Email: physics@wright.edu
+* **Department of Psychology**
+	+ Location: 335 Fawcett Hall
+	+ Phone: 937-775-2391
+	+ Email: psych@wright.edu
+
+**Boonshoft School of Medicine**
+* **Boonshoft School of Medicine**
+	+ Location: 290 White Hall
+	+ Phone: 937-775-2161
+	+ Email: not listed
+* **Department of Obstetrics and Gynecology (OB/GYN)**
+	+ Location: 1 Wyoming Street, BG 020, Dayton, OH 45409
+	+ Phone: 937-208-2301
+	+ Email: joan.mangan-boles@wright.edu
+* **Department of Orthopedic and Plastic Surgery**
+	+ Location: 30 E. Apple Street, Suite 2200, Dayton, OH 45409
+	+ Phone: 937-208-4955
+	+ Email: not listed
+* **Department of Pharmacology and Toxicology**
+	+ Location: 207 Health Sciences Bldg.
+	+ Phone: 937-775-2463
+	+ Email: pharmtox@wright.edu
+* **Department of Emergency Medicine**
+	+ Location: 2555 University Blvd., 110, Dayton, OH 45324
+	+ Phone: 937-775-8188
+	+ Email: som_em@wright.edu
+
+**Other**
+* **Lake Campus**
+	+ Location: 7600 Lake Campus Drive, Celina, OH 45822
+	+ Phone: 419-586-0300 (toll-free 1-800-237-1477)
+	+ Email: not listed
+* **University Honors Program**
+	+ Location: 101 Student Success Center, 3640 Colonel Glenn Hwy., Dayton, OH 45435
+	+ Phone: 937-775-2660
+	+ Email: Honors@wright.edu
+
+--------------------
+
+================================================================================
+QUERY 4
+================================================================================
+
+CQ04: Which schools sit beneath the College of Health, Education, and Human Services, and which departments sit beneath each school?
+
+RESPONSE:
+The College of Health, Education, and Human Services is organized into four schools (per the college description) and the university directory. Here are the schools and the departments beneath each:
+
+* **School of Education and Leadership**
+	+ Leadership Studies in Education and Organizations Department
+	+ Teacher Education Department
+* **School of Health and Exercise Sciences**
+	+ Department of Health and Exercise Science
+* **School of Nursing**
+	+ Department of Nursing
+* **School of Professional Psychology**
+	+ (No separate departments listed)
+* **School of Social Work and Human Services**
+	+ Human Services Department
+	+ Social Work Department
+
+--------------------
+
+================================================================================
+QUERY 5
+================================================================================
+
+CQ05: What administrative divisions and offices report to the Office of the Provost?
+
+RESPONSE:
+The Office of the Provost lists the following administrative divisions and offices:
+
+* **Academic Affairs**: resources that enhance, empower, and support success in the classroom, including honors and other educational programs
+* **Adult and Online Learning**: gateway for academic and holistic success for nontraditional and remote learners
+* **Accreditation and Assessment**: resources for accreditation, academic program review, and student learning outcomes
+* **Faculty Affairs**: home to the Center for Faculty Excellence, as well as faculty-specific documents, policies, forms, and other resources
+* **Curricular and Strategic Initiatives**: resources relating to the curriculum, and current projects to advance the university's mission
+* **Research and Innovation**: resources and tools for the advancement of research and scholarly activities, their compliance, and the development of innovations
+
+The Office of the Provost also links to the colleges, schools, and regional campus under its academic leadership:
+
+* Raj Soin College of Business
+* College of Engineering and Computer Science
+* Graduate School
+* College of Health, Education, and Human Services
+* Lake Campus
+* College of Liberal Arts
+* Boonshoft School of Medicine
+* College of Science and Mathematics
+
+Other provost-related areas include the Division of Student Success, Recognition and Awards, the Strategic Plan, and the Staff Directory and Organizational Chart.
+
+--------------------
+
+================================================================================
+QUERY 6
+================================================================================
+
+CQ06: What types of academic credentials does WSU offer (minor, undergraduate certificate, graduate certificate, bachelor's, master's, doctoral, microcredential), and which department/college grants each type?
+
+RESPONSE:
+Wright State University offers several types of academic credentials. Here is what the available information shows:
+
+* **Minor**: Offered across the colleges (for example Anthropology, Art History, Communication Studies, Economics, Geography, Philosophy, Public Health, Statistics). The A-Z index lists 61 minors.
+* **Undergraduate Certificate**: Offered by the colleges (for example the Foreign Service Undergraduate Certificate, Cyber Security Analytics Certificate (Undergraduate), Teaching English as a Foreign Language Undergraduate Certificate). The exact total and the granting department for each certificate are not given.
+* **Graduate Certificate**: Offered by the colleges (for example the Foreign Service Graduate Certificate, Teaching English to Speakers of Other Languages Graduate Certificate, Diversity and Social Inequality Certificate (Graduate)). The exact total is not given.
+* **Bachelor's**: Degrees such as BA, BS, BSB (Raj Soin College of Business), BSEd (Education), BSN (Nursing), and engineering degrees such as BSEE and BSME. The number of bachelor's programs per college is not given.
+* **Master's**: Degrees such as MS, MA, MPH, MASW, MAT and the engineering master's degrees (MSEE, MSME, MSCE). The number of master's programs per college is not given.
+* **Doctoral**: Ph.D. programs (Biomedical Sciences, Environmental Sciences, Human Factors and Industrial/Organizational Psychology, Interdisciplinary Applied Science & Mathematics) in the College of Science and Mathematics, and the M.D. in the Boonshoft School of Medicine; other doctoral programs include the Organizational Studies EdD.
+* **Microcredential**: Listed in the A-Z index; the granting department for each microcredential is not specified.
+
+--------------------
+
+================================================================================
+QUERY 7
+================================================================================
+
+CQ07: Which degree programs are jointly offered or cross-listed between two departments or colleges, spanning Science & Mathematics and the Boonshoft School of Medicine?
+
+RESPONSE:
+Here are some degree programs and units that span the College of Science and Mathematics and the Boonshoft School of Medicine (this list may not be complete):
+
+* **Neuroscience, Cell Biology, and Physiology (NCBP)**: the department is listed under both the College of Science and Mathematics and the Boonshoft School of Medicine. It offers Physiology and Neuroscience, BS and Physiology and Neuroscience, MS.
+* **Biochemistry and Molecular Biology**: the department appears in both the College of Science and Mathematics and the Boonshoft School of Medicine in the directory. It offers Biochemistry and Molecular Biology, BS and MS.
+* **Pharmacology and Toxicology, MS**: a Boonshoft School of Medicine department whose M.S. is also listed with the College of Science and Mathematics graduate tuition rates.
+
+Other programs that connect the two units (such as Microbiology and Immunology, MS) were not confirmed as jointly offered.
+
+--------------------
+
+================================================================================
+QUERY 8
+================================================================================
+
+CQ08: Who holds a given university leadership role (Provost, President), and what is the scope of their responsibility?
+
+RESPONSE:
+Here is the information on the university leadership roles at Wright State University:
+
+* **Provost**: The provost is the chief academic officer of the university and has responsibility for the university's academic affairs across the Dayton, Lake, and online campuses and programs. The provost collaborates with the president and other stakeholders in setting overall academic priorities and strategies, with an emphasis on groundbreaking research and preparing students for lifelong success. The Office of the Provost oversees Academic Affairs, Adult and Online Learning, Accreditation and Assessment, Faculty Affairs, Curricular and Strategic Initiatives, and Research and Innovation. The Provost's office also gives awards recognizing faculty excellence.
+* **President**: The reference material does not name the current holder of the presidency or give a detailed statement of the President's scope. It shows that the President works with the Provost in setting overall academic priorities and strategies, and that the President's Awards are among the faculty awards recognized by the Provost's office.
+
+The reference material also does not name the current Provost.
+
+--------------------
+
+================================================================================
+QUERY 9
+================================================================================
+
+CQ09: What administrative divisions exist under the Office of the Provost (Academic Affairs, Faculty Affairs, Research and Innovation), and what resources or functions does each provide?
+
+RESPONSE:
+Here are the administrative divisions under the Office of the Provost at Wright State University and what each provides:
+
+* **Academic Affairs**: Resources that enhance, empower, and support success in the classroom, including honors and other educational programs.
+	+ Popular resources: Academic Calendar, Academic Catalog, Commencement, Curriculog, Faculty Resources
+* **Faculty Affairs**: Home to the Center for Faculty Excellence, as well as faculty-specific documents, policies, forms, and other resources.
+* **Research and Innovation**: Resources and tools for the advancement of research and scholarly activities, as well as their compliance and the development of innovations.
+
+The Office of the Provost also includes these divisions and offices:
+
+* **Adult and Online Learning**: Gateway for academic and holistic success for nontraditional and remote learners.
+* **Accreditation and Assessment**: Resources for accreditation, academic program review, and student learning outcomes.
+* **Curricular and Strategic Initiatives**: Resources relating to the curriculum, as well as current projects underway to achieve and advance the university's mission.
+
+--------------------
+
+================================================================================
+QUERY 10
+================================================================================
+
+CQ10: What is Wright State's basic institutional profile (founding namesake, student enrollment, number of colleges, number of academic programs, campus locations)?
+
+RESPONSE:
+Here is Wright State University's basic institutional profile:
+
+* **Founding Namesake**: Wright State University was named to honor aviation pioneers Orville and Wilbur Wright, who invented the world's first successful airplane in their Dayton bicycle shop.
+* **Student Enrollment**: More than 11,000 students.
+* **Number of Colleges**: Six colleges, plus a medical school (the Boonshoft School of Medicine) and a branch campus.
+* **Number of Academic Programs**: 315 academic programs.
+* **Campus Locations**: Two campuses with 32 academic buildings on 730 acres:
+	1. **Dayton Campus**: Dayton, Ohio (the main campus)
+	2. **Lake Campus**: Celina, Ohio (branch campus on the shore of Grand Lake St. Marys)
+
+--------------------
+
+================================================================================
+QUERY 11
+================================================================================
+
+CQ11: What university policies exist within a given policy series (Series 3000 – Students, Series 5000 – Graduate Students and Programs), and what is each policy's number and title?
+
+RESPONSE:
+Here are the university policies within Series 3000 - Students and Series 5000 - Graduate Students and Programs, with each policy's number and title:
+
+**Series 3000 - Students**
+
+*Federal and State Regulations*
+
+* **University Policy 3010**: Student Privacy and Release of Educational Records - FERPA
+* **University Policy 3020**: F-1 International Students
+* **University Policy 3030**: J-1 Exchange Visitor
+* **University Policy 3060**: Ohio Residency Policy
+
+*Admissions*
+
+* **University Policy 3110**: Undergraduate Degree-Seeking Admissions
+* **University Policy 3130**: Dual Enrollment Admissions (College Credit Plus)
+* **University Policy 3140**: Readmission
+* **University Policy 3160**: Wright Path Program
+* **University Policy 3170**: Second Undergraduate Degree Admissions
+
+*Ohio Residency Policy*
+
+* **University Policy 3120**: Undergraduate Non-Degree Seeking Admissions Policy
+
+*Transfer and  Prior Learning Credit*
+
+* **University Policy 3210**: Ohio Articulation and Transfer Policy
+* **University Policy 3215**: Transfer Credit Regulations
+* **University Policy 3220**: Prior Learning Assessment Policy
+* **University Policy 3230**: Ohio Transfer Module (OTM)
+* **University Policy 3240**: Completion of Wright State Core Using Transfer Courses
+* **University Policy 3245**: Transfer Student Requirements for Writing Across the Curriculum
+* **University Policy 3260**: Transfer Credit for "D" Grades
+* **University Policy 3265**: Transfer Policy for Plus/Minus Grading
+* **University Policy 3280**: Transfer Credit for Advanced Placement (AP)
+* **University Policy 3285**: Transfer Credit for Military Training, Experience and Coursework
+
+*Undergraduate Academic Standing*
+
+* **University Policy 3315**: Internship Policy
+* **University Policy 3320**: Academic Classification based on Hours Completed
+* **University Policy 3340**: Dean's List and President's List
+* **University Policy 3350**: Academic Standing: Good Standing and Probation
+* **University Policy 3365**: Non-Academic Dismissal from Academic Units
+* **University Policy 3370**: Fresh Start Policy
+* **University Policy 3375**: Second Start Policy
+* **University Policy 3380**: Religious Excused Absences
+
+*Registration*
+
+* **University Policy 3404**: Required Advisor Approval for Registration Policy
+* **University Policy 3405**: Auditing Classes
+* **University Policy 3410**: Required Selective Service Registration for In-State Tuition
+* **University Policy 3420**: Refunds and Refund Appeals
+* **University Policy 3430**: Course Registration, Add, Attendance, and Administrative Drop Policy
+* **University Policy 3435**: Credit Hour Maximums
+
+*Course Drops and Repeats*
+
+* **University Policy 3510**: Withdrawal Policy
+* **University Policy 3520**: Course Repeats and Replacement
+
+*Requirements for Degree and Program Completion*
+
+* **University Policy 3601**: Semester Credit Hours Required to meet Degree Requirements
+* **University Policy 3620**: Requirements and Residency for an Undergraduate Degree
+* **University Policy 3625**: Course Substitutions to Accommodate Disabilities
+* **University Policy 3630**: Multiple Undergraduate Degrees
+* **University Policy 3640**: Graduating with Latin Honors
+* **University Policy 3660**: Posthumous Degrees and Recognitions
+* **University Policy 3670**: Honorary Degree
+* **University Policy 3685**: Degree Application and Commencement Participation
+
+*Student Conduct and Integrity*
+
+* **University Policy 3710**: Academic Integrity Standards and Process for Misconduct
+* **University Policy 3720**: Code of Student Conduct
+
+*Student-Athletes*
+
+* **University Policy 3810**: Student-Athlete Compensation for Use of Name, Image, and Likeness
+
+**Series 5000 - Graduate Students and Programs**
+
+*Admission*
+
+* **University Policy 5010**: Categories of Admission
+* **University Policy 5020**: General Requirements for Graduate Admission
+* **University Policy 5040**: Admission of Students with Three-Year Bachelor’s Degrees
+* **University Policy 5070**: International Students
+* **University Policy 5080**: Petition for Graduate Admission
+
+*Graduate Assistantships & Scholarships*
+
+* **University Policy 5101**: Graduate Assistantships and Scholarships
+* **University Policy 5110**: Types of Appointments: Graduate Assistantships and Scholarships
+* **University Policy 5120**: Graduate Assistants
+* **University Policy 5130**: Graduate Scholarships
+* **University Policy 5140**: Graduate Council Scholarships
+* **University Policy 5150**: Fee Remission for Graduate Research Assistants
+
+*Registration*
+
+* **University Policy 5220**: Procedure for Subsequent Registration
+* **University Policy 5240**: Course Audit
+* **University Policy 5250**: Full-Time Status
+* **University Policy 5270**: Continuing Registration
+
+*Graduate Credit, Grades and Graduation*
+
+* **University Policy 5310**: Grading Standards for Dual Listed Courses
+* **University Policy 5320**: Retroactive Graduate Credit
+* **University Policy 5330**: Graduate Credit for Undergraduates
+* **University Policy 5340**: Transfer Credit
+* **University Policy 5345**: Credit By Examination
+* **University Policy 5350**: Non-Contact Course Credit
+* **University Policy 5360**: Course Repeats
+* **University Policy 5370**: Academic Standards
+* **University Policy 5380**: Residence Requirements
+
+*Graduate Advising*
+
+* **University Policy 5420**: Advisor-Advisee Interaction
+* **University Policy 5430**: Responsibility for Research Project Grading
+* **University Policy 5440**: Monitoring of Graduate Student Progress
+* **University Policy 5450**: Program Handbooks and Guidelines
+* **University Policy 5460**: Graduate Program Communications
+* **University Policy 5470**: Program of Study
+
+*Requirements for Master's Degrees*
+
+* **University Policy 5515**: Thesis
+* **University Policy 5520**: Time Limit for Master's Degrees
+* **University Policy 5530**: Credit Hour Requirement for Master's Degrees
+* **University Policy 5560**: Second Master's Degree
+* **University Policy 5570**: Dual Master's Degree Programs
+* **University Policy 5580**: Fresh Start Policy
+
+*Post-Master's Level Degree Programs*
+
+* **University Policy 5610**: Regulations for Post-Master's Degree Programs
+
+*Doctoral Requirements*
+
+* **University Policy 5720**: Requirements Specific to Doctoral Degrees
+* **University Policy 5740**: Transfer Credit (Doctoral)
+
+*Certificate Programs*
+
+* **University Policy 5810**: Academic Standards for Graduate Certificate Programs
+* **University Policy 5820**: Credit Hour Residency Requirement for Graduate Certificate Programs
+* **University Policy 5830**: Graduate Microcredentials
+
+--------------------
+
+================================================================================
+QUERY 12
+================================================================================
+
+CQ12: Which university policy governs a specific procedural topic (academic integrity, course registration, tuition refunds, FERPA/student privacy)?
+
+RESPONSE:
+Here are the university policies that govern these procedural topics:
+
+* **Academic Integrity**:
+	* University Policy 3710: Academic Integrity Standards and Process for Misconduct
+	* University Policy 3720: Code of Student Conduct (related)
+
+* **Course Registration**:
+	* University Policy 3404: Required Advisor Approval for Registration Policy
+	* University Policy 3405: Auditing Classes
+	* University Policy 3410: Required Selective Service Registration for In-State Tuition
+	* University Policy 3430: Course Registration, Add, Attendance, and Administrative Drop Policy
+	* University Policy 3435: Credit Hour Maximums
+	* Graduate students: University Policy 5220 (Procedure for Subsequent Registration), 5240 (Course Audit), 5250 (Full-Time Status), 5270 (Continuing Registration)
+
+* **Tuition Refunds**:
+	* University Policy 3420: Refunds and Refund Appeals
+	* University Policy 14510: Tuition and Fee Refunds for MD Program
+
+* **FERPA/Student Privacy**:
+	* University Policy 3010: Student Privacy and Release of Educational Records - FERPA
+
+--------------------
+
+================================================================================
+QUERY 13
+================================================================================
+
+CQ13: Which policies apply specifically to graduate students versus undergraduate students versus the Boonshoft School of Medicine?
+
+RESPONSE:
+Here are the university policies that apply specifically to graduate students, undergraduate students, and the Boonshoft School of Medicine:
+
+**Graduate Students (Series 5000)**:
+
+* **University Policy 5010**: Categories of Admission
+* **University Policy 5020**: General Requirements for Graduate Admission
+* **University Policy 5040**: Admission of Students with Three-Year Bachelor’s Degrees
+* **University Policy 5070**: International Students
+* **University Policy 5080**: Petition for Graduate Admission
+* **University Policy 5101**: Graduate Assistantships and Scholarships
+* **University Policy 5110**: Types of Appointments: Graduate Assistantships and Scholarships
+* **University Policy 5120**: Graduate Assistants
+* **University Policy 5130**: Graduate Scholarships
+* **University Policy 5140**: Graduate Council Scholarships
+* **University Policy 5150**: Fee Remission for Graduate Research Assistants
+* **University Policy 5220**: Procedure for Subsequent Registration
+* **University Policy 5240**: Course Audit
+* **University Policy 5250**: Full-Time Status
+* **University Policy 5270**: Continuing Registration
+* **University Policy 5310**: Grading Standards for Dual Listed Courses
+* **University Policy 5320**: Retroactive Graduate Credit
+* **University Policy 5330**: Graduate Credit for Undergraduates
+* **University Policy 5340**: Transfer Credit
+* **University Policy 5345**: Credit By Examination
+* **University Policy 5350**: Non-Contact Course Credit
+* **University Policy 5360**: Course Repeats
+* **University Policy 5370**: Academic Standards
+* **University Policy 5380**: Residence Requirements
+* **University Policy 5420**: Advisor-Advisee Interaction
+* **University Policy 5430**: Responsibility for Research Project Grading
+* **University Policy 5440**: Monitoring of Graduate Student Progress
+* **University Policy 5450**: Program Handbooks and Guidelines
+* **University Policy 5460**: Graduate Program Communications
+* **University Policy 5470**: Program of Study
+* **University Policy 5515**: Thesis
+* **University Policy 5520**: Time Limit for Master's Degrees
+* **University Policy 5530**: Credit Hour Requirement for Master's Degrees
+* **University Policy 5560**: Second Master's Degree
+* **University Policy 5570**: Dual Master's Degree Programs
+* **University Policy 5580**: Fresh Start Policy
+* **University Policy 5610**: Regulations for Post-Master's Degree Programs
+* **University Policy 5720**: Requirements Specific to Doctoral Degrees
+* **University Policy 5740**: Transfer Credit (Doctoral)
+* **University Policy 5810**: Academic Standards for Graduate Certificate Programs
+* **University Policy 5820**: Credit Hour Residency Requirement for Graduate Certificate Programs
+* **University Policy 5830**: Graduate Microcredentials
+
+**Undergraduate Students**:
+
+* **University Policy 3110**: Undergraduate Degree-Seeking Admissions
+* **University Policy 3120**: Undergraduate Non-Degree Seeking Admissions Policy
+* **University Policy 3130**: Dual Enrollment Admissions (College Credit Plus)
+* **University Policy 3140**: Readmission
+* **University Policy 3160**: Wright Path Program
+* **University Policy 3170**: Second Undergraduate Degree Admissions
+* **University Policy 3315**: Internship Policy
+* **University Policy 3320**: Academic Classification based on Hours Completed
+* **University Policy 3340**: Dean's List and President's List
+* **University Policy 3350**: Academic Standing: Good Standing and Probation
+* **University Policy 3365**: Non-Academic Dismissal from Academic Units
+* **University Policy 3370**: Fresh Start Policy
+* **University Policy 3375**: Second Start Policy
+* **University Policy 3380**: Religious Excused Absences
+* **University Policy 3601**: Semester Credit Hours Required to meet Degree Requirements
+* **University Policy 3620**: Requirements and Residency for an Undergraduate Degree
+* **University Policy 3625**: Course Substitutions to Accommodate Disabilities
+* **University Policy 3630**: Multiple Undergraduate Degrees
+* **University Policy 3640**: Graduating with Latin Honors
+* **University Policy 4090**: Undergraduate Petitions
+* **University Policy 4220**: Preparing New Undergraduate Degree or Major Program Proposals
+* **University Policy 4230**: New Minor Program or Concentration Proposals
+* **University Policy 4240**: Undergraduate Certificate Programs
+* **University Policy 4260**: Undergraduate Microcredentials
+
+**Boonshoft School of Medicine (Series 14000)**:
+
+* **University Policy 14010**: Non-Faculty Instructors
+* **University Policy 14020**: Non-Involvement of Care Providers in Medical Student Assessment and Promotion
+* **University Policy 14410**: MD Program Academic Standing
+* **University Policy 14420**: Advancement and Graduation
+* **University Policy 14430**: Appeals
+* **University Policy 14440**: MD Program Duty Hours
+* **University Policy 14450**: MD Program Assessment Timeliness
+* **University Policy 14460**: MD Program USMLE Timing Requirements
+* **University Policy 14470**: MD Program Immunization Requirements
+* **University Policy 14480**: Technical Standards
+* **University Policy 14480**: MD Program Leaves of Absence
+* **University Policy 14490**: Transfers
+* **University Policy 14510**: Tuition and Fee Refunds for MD Program
+
+--------------------
+
+================================================================================
+QUERY 14
+================================================================================
+
+CQ14: When was a given policy most recently updated, and what are the most recently revised policies university-wide?
+
+RESPONSE:
+Unfortunately, the provided reference information does not contain information on specific dates of policy updates or revisions. However, the following information is available:
+
+* University Policy 1130 Academic Calendar was last revised in 2022, however the exact date of the last revision is not specified.
+* University Policy 1235 Ohio Residency Policy was last revised in 2021, however the exact date of the last revision is not specified.
+* University Policy 7410 Posting Policy was last revised in 2019, however the exact date of the last revision is not specified.
+* University Policy 12210 Reporting Injuries and Illnesses was last revised in 2018, however the exact date of the last revision is not specified.
+* University Policy 13650 Responsible Use of Computing Resources was last revised in 2017, however the exact date of the last revision is not specified.
+* University Policy 11210 Self-Balancing Personal Scooter Ban was last revised in 2016, however the exact date of the last revision is not specified.
+* University Policy 7240 Service Animal Use on Campus was last revised in 2015, however the exact date of the last revision is not specified.
+* University Policy 12220 Academic Freedom and Professional Responsibilities was last revised in 2014, however the exact date of the last revision is not specified.
+* University Policy 12350 Notice of Non-Discrimination was last revised in 2013, however the exact date of the last revision is not specified.
+* University Policy 12500 Lobbying Registration & Reporting was last revised in 2012, however the exact date of the last revision is not specified.
+* University Policy 12700 Expressive Activity; Free Speech was last revised in 2011, however the exact date of the last revision is not specified.
+* University Policy 12800 Non-Discrimination was last revised in 2010, however the exact date of the last revision is not specified.
+* University Policy 12810 Non-Retaliation was last revised in 2010, however the exact date of the last revision is not specified.
+* University Policy 12820 Affirmations; Prohibited Acts was last revised in 2009, however the exact date of the last revision is not specified.
+* University Policy 12900 Hazing was last revised in 2008, however the exact date of the last revision is not specified.
+* University Policy 20100 Faculty Constitution was last revised in 2007, however the exact date of the last revision is not specified.
+* University Policy 20200 Faculty Workload Policy was last revised in 2007, however the exact date of the last revision is not specified.
+* University Policy 20250 Textbook Selection was last revised in 2006, however the exact date of the last revision is not specified.
+* University Policy 20300 Faculty Rights and Responsibilities was last revised in 2006, however the exact date of the last revision is not specified.
+* University Policy 20350 Faculty Credentials was last revised in 2005, however the exact date of the last revision is not specified.
+* University Policy 20400 Faculty Awards was last revised in 2004, however the exact date of the last revision is not specified.
+* University Policy 20500 Consensual Relations was last revised in 2003, however the exact date of the last revision is not specified.
+* University Policy 20600 Review of Administrators was last revised in 2002, however the exact date of the last revision is not specified.
+* University Policy 20800 Parental Accommodations was last revised in 2001, however the exact date of the last revision is not specified.
+* University Policy 21200 Policies was last revised in 2000, however the exact date of the last revision is not specified.
+
+As for the most recently revised policies university-wide, the following information is available:
+
+* University Policy 1130 Academic Calendar was last revised in 2022.
+* University Policy 1235 Ohio Residency Policy was last revised in 2021.
+* University Policy 7410 Posting Policy was last revised in 2019.
+* University Policy 12210 Reporting Injuries and Illnesses was last revised in 2018.
+* University Policy 13650 Responsible Use of Computing Resources was last revised in 2017.
+* University Policy 11210 Self-Balancing Personal Scooter Ban was last revised in 2016.
+* University Policy 7240 Service Animal Use on Campus was last revised in 2015.
+
+
+--------------------
+
+================================================================================
+QUERY 15
+================================================================================
+
+CQ15: What student services (counseling, disability services, career services, financial aid) are available to WSU students, and which office administers each service?
+
+RESPONSE:
+Here are the student services available to WSU students, and the office that administers each (as listed in the Student Handbook and university directory):
+
+**Counseling**:
+* Counseling and Wellness Services: Administered by Counseling and Wellness Services
+* Raider Cares and Mental Health Emergencies: Administered by Raider Cares and Mental Health Emergencies
+* Student Advocacy and Wellness: Administered by Student Advocacy and Wellness
+* Student Health Services: Administered by Student Health Services
+
+**Disability Services**:
+* Disability Services: Administered by the Office of Disability Services
+* Lake Campus students: Disability Services, Lake Campus
+
+**Career Services**:
+* Career Services: Administered by Career Services
+* Raj Soin College of Business: Office of Career Management (100 Rike Hall)
+* College of Engineering and Computer Science: Brandeberry Career Development Center (280 Joshi Research Center)
+
+**Financial Aid**:
+* Financial Aid: Administered by the Financial Aid office
+* Bursar: fees, payments, and refunds
+* Enrollment Services (RaiderConnect) and Registrar: registration and records
+
+**Other Student Services**:
+* Academic Advising: Academic Advising
+* Academic Success Centers: Academic Success Centers
+* Admissions (Graduate) and Admissions (Undergraduate): the respective admissions offices
+* Transfer Center, Tutoring Services, Math Learning Center, and Foundation Studies: academic student services
+* University Honors Program, University Libraries, and University Writing Center
+* Dining Services, Residence Life and Housing, and Parking and Transportation
+* Police Department
+* Veteran and Military Center
+* University Center for International Education
+* Student Union Administrative Office
+* Community Standards and Student Conduct
+
+--------------------
+
+================================================================================
+QUERY 16
+================================================================================
+
+CQ16: What policies and procedures govern student conduct, organizations, and general campus life (Code of Student Conduct, posting policy, alcohol policy)?
+
+RESPONSE:
+Here are the policies and procedures that govern student conduct, organizations, and general campus life:
+
+**Student Conduct**:
+* University Policy 3720: Code of Student Conduct (administered with Community Standards and Student Conduct)
+* University Policy 3710: Academic Integrity Standards and Process for Misconduct
+* University Policy 1290: Hazing
+* University Policy 1270: Sex/Gender-Based Harassment, Discrimination, and Sexual Misconduct Policy
+* Administrative Grievance Process, Bias Incident Response Team, and Disability Discrimination Complaint Procedure
+
+**Student Organizations**:
+* Student Organization Policies and Procedures (formation and continuation of student organizations; considered equally in force with the General Policies and Procedures)
+* Posting Policy, Student Orgs Policies and Procedures
+* University Policy 7110: Solicitations, Distributions, and Postings
+* University Policy 7120: Bulletin Boards, Signs, and Posting
+
+**General Campus Life**:
+* University Policy 9710: Alcohol Consumption on University Property
+* University Policy 7120: Bulletin Boards, Signs, and Posting (posting policy)
+* University Policy 7130: Keys and Locks
+* University Policy 7210: Firearms, Deadly Weapons, Explosives or Dangerous Ordnances Policy
+* University Policy 7230: Tobacco Free Policy
+* University Policy 7240: Self-Balancing Personal Scooter Ban
+* University Policy 7250: Prohibition of Camping on University Property
+* University Policy 7410: Parking
+* University Policy 7420: Campus Traffic Control
+* University Policy 1260: Expressive Activity; Free Speech
+* University Policy 12120: Advertising
+* University Policy 13270: Emergency Care for Injuries and Illnesses
+* Annual Security & Fire Safety Report
+
+--------------------
+
+================================================================================
+QUERY 17
+================================================================================
+
+CQ17: What is the tuition rate for a given student category (undergraduate vs. graduate, Ohio resident vs. non-resident, Wright Guarantee cohort vs. non-guarantee), and which college or program does that rate apply to?
+
+RESPONSE:
+Here are the 2026-27 tuition rates for the specified student categories (per semester, 11-18 hours unless noted):
+
+**Undergraduate Wright Guarantee** (new incoming, degree-seeking students starting Fall 2026 or Spring 2027):
+* Ohio Resident (Commuting): $6,085 ($546/hour for 1-10.5 hours)
+* Ohio Resident (Living on Campus): $6,085 ($546/hour for 1-10.5 hours)
+* Non-Ohio Resident: $11,431 ($1,038/hour for 1-10.5 hours); the non-resident portion of tuition ($5,346 or $492/hour) is not guaranteed
+
+**Undergraduate Non-Guarantee**:
+* Ohio Resident (Commuting): $4,722 ($426/hour for 1-10.5 hours)
+* Ohio Resident (Living on Campus): $4,722 ($426/hour for 1-10.5 hours)
+* Non-Ohio Resident: $10,068 ($918/hour for 1-10.5 hours)
+
+**Graduate and Professional** (Ohio Resident / Non-Ohio Resident):
+* Graduate Tuition: $7,580 / $12,824 ($700/hour / $1,188/hour for 1-10.5 hours)
+* Raj Soin College of Business (all programs): $8,656 / $13,900 ($800/hour / $1,288/hour)
+* College of Engineering and Computer Science (all programs): $8,656 / $13,900 ($800/hour / $1,288/hour)
+* Nursing (M.S.): $8,656 / $13,900 ($800/hour / $1,288/hour)
+* Doctor of Nursing Practice (11 or more hours): $8,656 / $13,900 ($800/hour / $1,288/hour)
+* College of Science and Mathematics (Anatomy M.S., Biochemistry and Molecular Biology M.S., Microbiology and Immunology M.S., Physiology and Neuroscience M.S., Biomedical Sciences Ph.D., Environmental Sciences Ph.D., Human Factors and Industrial/Organizational Psychology Ph.D., Interdisciplinary Applied Science and Mathematics Ph.D.): $8,656 / $13,900 ($800/hour / $1,288/hour)
+* Public Health (M.P.H.): $8,656 / $13,900 ($800/hour / $1,288/hour)
+* Pharmacology and Toxicology (M.S.): $8,656 / $13,900 ($800/hour / $1,288/hour)
+* School of Professional Psychology (11 or more hours): $11,213 / $18,048 ($1,039/hour / $1,676/hour)
+* Boonshoft School of Medicine, M1, M2, and M4 (11 or more hours): $24,465 / $40,761
+* Boonshoft School of Medicine, M3 (11 or more hours): $32,619 / $48,915
+
+**Wright Guarantee Cohort**: The Wright Guarantee Tuition Program guarantees the same annual cost of in-state tuition, housing rates, and meal plans over a four-year college career for new incoming, degree-seeking undergraduate students. It applies to both the Dayton and Lake campuses and applies to undergraduate students; graduate and professional rates are set annually by the Board of Trustees.
+
+Per-hour rates apply to each billable credit hour in excess of 18. Male students aged 18-26 must report a selective service number or non-resident fees will be assessed.
+
+--------------------
+
+================================================================================
+QUERY 18
+================================================================================
+
+CQ18: What additional costs (housing, meal plan, required fees) are bundled with tuition under the Wright Guarantee Tuition Program, and how do the total costs compare across resident/non-resident and commuter/on-campus categories?
+
+RESPONSE:
+Under the Wright Guarantee Tuition Program (2026-27), the same annual cost of in-state tuition, housing rates, and meal plans is guaranteed over a four-year college career. Here is the breakdown:
+
+**Cost Components (per semester)**:
+
+* Undergraduate Tuition (11-18 hours): $6,085 (Ohio Resident) / $11,431 (Non-Ohio Resident)
+* Campus Housing (Woods Double): $2,878 (on campus only)
+* Meals (Gold Campus Dining): $2,000 (on campus only)
+* Activity/Communications/Hospitality Fees: $463 (on campus only)
+* Required Fees (Career Services and Campus Engagement): $233.50 (all categories)
+
+**Estimated Total Costs**:
+
+* Ohio Resident (Commuting):
+	+ Tuition: $6,085
+	+ Required Fees: $233.50
+	+ Total for one semester: $6,318.50
+	+ Total for two semesters (fall and spring): $12,637
+* Ohio Resident (Living on Campus):
+	+ Tuition: $6,085
+	+ Campus Housing (Woods Double): $2,878
+	+ Meals (Gold Campus Dining): $2,000
+	+ Activity/Communications/Hospitality Fees: $463
+	+ Required Fees: $233.50
+	+ Total for one semester: $11,659.50
+	+ Total for two semesters (fall and spring): $23,319
+* Non-Ohio Resident:
+	+ Tuition: $11,431
+	+ Campus Housing (Woods Double): $2,878
+	+ Meals (Gold Campus Dining): $2,000
+	+ Activity/Communications/Hospitality Fees: $463
+	+ Required Fees: $233.50
+	+ Total for one semester: $17,005.50
+	+ Total for two semesters (fall and spring): $34,011
+
+**Comparison**: A commuter pays $12,637 over two semesters, an on-campus Ohio resident $23,319, and a non-Ohio resident $34,011. The non-Ohio resident portion of tuition ($5,346 per semester, or $492/hour) is not guaranteed. Housing is based on double occupancy in a Woods room, and Gold Campus Dining is the default meal plan for residential students.
+
+--------------------
+
+================================================================================
+QUERY 19
+================================================================================
+
+CQ19: What research units (departments/programs) exist at WSU, which college does each belong to, and what research output (publications, datasets, projects, activities, prizes) is associated with each unit?
+
+RESPONSE:
+The Find Research at Wright State University portal lists 34 research units, all of type Organizational unit: Department, with their affiliated college or school:
+
+* Biochemistry and Molecular Biology
+	+ College/School: College of Science and Mathematics
+
+* Biological Sciences
+	+ College/School: College of Science and Mathematics
+
+* Biomedical Sciences
+	+ College/School: College of Science and Mathematics
+
+* Chemistry
+	+ College/School: College of Science and Mathematics
+
+* Mathematics and Statistics
+	+ College/School: College of Science and Mathematics
+
+* Physics
+	+ College/School: College of Science and Mathematics
+
+* Psychology
+	+ College/School: College of Science and Mathematics
+
+* Neuroscience, Cell Biology, and Physiology (NCBP)
+	+ College/School: College of Science and Mathematics; Boonshoft School of Medicine
+
+* Biomedical, Industrial, and Human Factors Engineering
+	+ College/School: College of Engineering and Computer Science
+
+* Computer Science and Engineering
+	+ College/School: College of Engineering and Computer Science
+
+* Electrical Engineering
+	+ College/School: College of Engineering and Computer Science
+
+* Mechanical and Materials Engineering
+	+ College/School: College of Engineering and Computer Science
+
+* Dermatology
+	+ College/School: Boonshoft School of Medicine
+
+* Emergency Medicine
+	+ College/School: Boonshoft School of Medicine
+
+* Family Medicine
+	+ College/School: Boonshoft School of Medicine
+
+* Geriatrics
+	+ College/School: Boonshoft School of Medicine
+
+* Internal Medicine
+	+ College/School: Boonshoft School of Medicine
+
+* Medical Education
+	+ College/School: Boonshoft School of Medicine
+
+* Military & Veteran Affairs
+	+ College/School: Boonshoft School of Medicine
+
+* Obstetrics and Gynecology (OB/GYN)
+	+ College/School: Boonshoft School of Medicine
+
+* Orthopedic and Plastic Surgery
+	+ College/School: Boonshoft School of Medicine
+
+* Pediatrics
+	+ College/School: Boonshoft School of Medicine
+
+* Pharmacology and Toxicology
+	+ College/School: Boonshoft School of Medicine
+
+* Population and Public Health Sciences
+	+ College/School: Boonshoft School of Medicine
+
+* Psychiatry
+	+ College/School: Boonshoft School of Medicine
+
+* Surgery
+	+ College/School: Boonshoft School of Medicine
+
+* Economics
+	+ College/School: School of Finance, Accountancy, Management Information Systems & Economics (Raj Soin College of Business)
+
+* Finance and Financial Services
+	+ College/School: School of Finance, Accountancy, Management Information Systems & Economics (Raj Soin College of Business)
+
+* Marketing & Entrepreneurship
+	+ College/School: School of Supply Chain Management, Marketing, & Management (Raj Soin College of Business)
+
+* Management and International Business
+	+ College/School: Management, Human Resources & International Business (Raj Soin College of Business)
+
+* Health and Exercise Science
+	+ College/School: School of Health and Exercise Sciences (College of Health, Education, and Human Services)
+
+* Nursing
+	+ College/School: School of Nursing (College of Health, Education, and Human Services)
+
+* Human Services
+	+ College/School: School of Social Work and Human Services (College of Health, Education, and Human Services)
+
+* Social Work
+	+ College/School: School of Social Work and Human Services (College of Health, Education, and Human Services)
+
+The portal aggregates faculty and staff scholarly articles, research output, collaboration partners, and research activity from internal and external sources, but the listing page does not show per-unit counts of publications, datasets, projects, activities, or prizes. Those counts are available on each unit's profile page.
+
+--------------------
+
+================================================================================
+QUERY 20
+================================================================================
+
+CQ20: What is the step-by-step admission and graduation procedure for a graduate student (application, transcripts, fees, program of study, thesis/dissertation, commencement), and which university policy governs each step?
+
+RESPONSE:
+Here is the step-by-step admission and graduation procedure for a graduate student at WSU, with the governing policies:
+
+**Admission Procedure** (Policies 5010 Categories of Admission, 5020 General Requirements for Graduate Admission, 5040 Admission of Students with Three-Year Bachelor's Degrees, 5070 International Students, 5080 Petition for Graduate Admission)
+
+1. **Submit Application** (University Policy 5020, General Requirements for Graduate Admission)
+	* Submit a completed graduate admission application to the Graduate School through the online application portal
+	* Applications and all supporting credentials should be received at least four weeks before registration for the semester of entry (some programs require earlier deadlines)
+2. **Request Official Transcripts** (University Policy 5020, General Requirements for Graduate Admission; Policy 5040 for three-year bachelor's degrees)
+	* Request that the registrars of all colleges or universities previously attended send one official transcript directly to the Graduate School
+3. **Pay Application Fee** (University Policy 5020)
+	* $40 (domestic) or $70 (international) non-refundable fee; McNair Scholars may have it waived
+	* International applicants are also covered by University Policy 5070
+4. **Submit Test Scores and Supporting Materials** (University Policy 5020)
+	* If the program requires them: test scores, letters of recommendation, statement of purpose, or statement of goals and objectives
+5. **Graduate School Review** (University Policy 5020)
+	* The Graduate School reviews the file, calculates undergraduate and graduate GPAs, and sends the application to the program for a recommendation
+6. **Program Review and Recommendation** (University Policy 5020)
+	* The program reviews academic credentials and sends an admission recommendation to the Graduate School
+7. **Associate Director of Graduate Admissions Review** (University Policy 5020)
+	* Determines whether Graduate School admission requirements have been met
+8. **Notification of Admission Decision** (University Policy 5010, Categories of Admission)
+	* The Graduate School notifies the applicant by letter
+9. **Petition for Admission, if needed** (University Policy 5080, Petition for Graduate Admission)
+	* For applicants who do not meet minimum requirements, or students dismissed from a program
+
+**Registration** (University Policies 5220 Procedure for Subsequent Registration, 5240 Course Audit, 5250 Full-Time Status, 5270 Continuing Registration)
+* Students must be admitted to the Graduate School to register for and earn graduate credit; new students receive WINGS login credentials and register during the period indicated in the academic calendar
+
+**Graduation Procedure**
+
+1. **Program of Study** (University Policy 5470, Program of Study)
+	* Have a current, approved program of study on file in the Graduate School and/or a current degree audit in uAchieve
+2. **Meet Academic Standards and Time Limits** (University Policies 5370 Academic Standards, 5520 Time Limit for Master's Degrees, 5720 Requirements Specific to Doctoral Degrees, 5810 Academic Standards for Graduate Certificate Programs)
+	* Cumulative GPA of at least 3.0 in all graduate credit courses; no more than six semester hours of "C"
+	* Complete a master's degree within seven years, a doctoral degree within ten years, and a certificate within five years
+3. **Residency / Credit Hours** (University Policy 5380, Residence Requirements; 5530 Credit Hour Requirement for Master's Degrees)
+	* Complete at least 50 percent of credit hours at Wright State
+4. **Thesis or Dissertation and Final Examination** (University Policy 5515, Thesis; 5720 for doctoral degrees)
+	* Complete a final comprehensive examination if required by the program
+	* Present one approved copy of the thesis/dissertation for approval by the dean of the Graduate School and submission to OhioLINK
+	* Register for at least one graduate credit hour in the term the thesis/dissertation is defended (University Policy 5270, Continuing Registration)
+5. **Application for Degree** (University Policy 3685, Degree Application and Commencement Participation)
+	* Apply online in WINGS Express (Student and Financial Aid > Registration and Records > Apply for Graduation) by the academic calendar deadline
+	* Pay the $35 fee (charged each time an application is submitted); submit a separate application for each degree
+6. **Commencement** (University Policy 3685)
+	* Held twice annually at the end of the fall and spring semesters; select the option to attend on the graduation application
+
+--------------------
+
