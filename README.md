@@ -14,8 +14,7 @@ Raider-GPT is a Flask-based organizational question-answering prototype. It inde
 
 | Path | Purpose |
 | --- | --- |
-| `app.py` | Flask application entry point; accepts JSON URL submissions. |
-| `app2.py` | Alternate Flask entry point; supports the browser's multipart form and `.txt` URL uploads. |
+| `app.py` |  Flask entry point; supports the browser's multipart form and `.txt` URL uploads. |
 | `src/` | Scraping, FAISS indexing, retrieval, query routing, prompts, and input validation. |
 | `templates/`, `static/` | Login, URL-submission, and chat pages and their assets. |
 | `KG_RAG/` | Competency questions, ontology/model graph files, SPARQL queries, and evaluation outputs. |
@@ -80,12 +79,11 @@ Knowledge-graph retrieval loads precomputed results from `KG_RAG/Opus5.5/query_r
 From the repository root, start the upload-enabled app:
 
 ```bash
-python app2.py
+python app.py
 ```
 
 Open [http://localhost:5000](http://localhost:5000). The root page redirects to the login page; `/index` serves the URL-submission page and `/organization-gpt` serves the chat page.
 
-The browser's URL form sends multipart form data, so use `app2.py` for the supplied UI. `app.py` is the alternative JSON-only URL-submission entry point. The included `start.sh` and `docker_file` currently launch `app.py`.
 
 ### Submit URLs
 
@@ -100,7 +98,7 @@ The equivalent JSON request to either entry point is:
 }
 ```
 
-`base_urls` are sitemap URLs. `extra_urls` are direct page URLs. In `app2.py`, form submissions may also provide these arrays as JSON-encoded form fields and include an optional `urls_file` `.txt` upload.
+`base_urls` are sitemap URLs. `extra_urls` are direct page URLs. In `app.py`, form submissions may also provide these arrays as JSON-encoded form fields and include an optional `urls_file` `.txt` upload.
 
 ## HTTP endpoints
 
@@ -120,20 +118,13 @@ Each chat event is a `data:` JSON payload. Response chunks include `content` and
 
 `KG_RAG/` contains the competency questions, ontology, graph/query files, and saved results for the Opus 5.5 and OSS 120B model runs. The Flask application uses the precomputed Opus 5.5 `query_results.json` for lookup; it does not execute the included SPARQL queries as part of each chat request. `run_cqs.py` calls a running local chat server and has file paths that may need adjustment for another checkout.
 
-## Tests
-
-The repository includes a focused test for parsing URL text files. Install `pytest` in the active environment if it is not already available, then run:
-
-```bash
-python -m pytest
-```
 
 ## Notes and limitations
 
 - The FAISS index is local application data. Keep `FAISS_INDEX_PATH` stable between runs to reuse it; deleting the index files removes the stored index.
 - Page ingestion fetches the URLs you submit and their sitemap entries; it does not recursively crawl each page's links.
 - This is a prototype, not a production-ready private deployment. The login implementation is demo-only, and the application should not be exposed publicly without proper authentication, deployment hardening, and a review of data-handling requirements.
-- The Docker setup is also a prototype. Its startup script launches `app.py`, not the multipart-upload-enabled `app2.py`; the knowledge-graph path also needs to be valid inside the container.
+
 
 ## License
 
