@@ -11,8 +11,8 @@ from src import logger
 conversation_history = []
 history_lock = threading.Lock()
 MAX_TOKENS_PER_MESSAGE = 500
-MAX_CONTEXT_TOKENS = int(os.getenv("MAX_CONTEXT_TOKENS", "15000"))
-NUM_CTX = int(os.getenv("NUM_CTX", "15000"))  # total Ollama window: system + history + KG + RAG + query
+MAX_CONTEXT_TOKENS = int(os.getenv("MAX_CONTEXT_TOKENS", "25000"))
+NUM_CTX = int(os.getenv("NUM_CTX", "25000"))  # total Ollama window: system + history + KG + RAG + query
 
 
 def count_tokens_approximate(text: str) -> int:

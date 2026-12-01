@@ -9,10 +9,26 @@ RESULTS = Path(sys.argv[1] if len(sys.argv) > 1 else "KG_RAG/Results")
 OUT = Path(sys.argv[2] if len(sys.argv) > 2 else ".")
 
 
-def docx_text(path):
-    return subprocess.run(["pandoc", "-t", "plain", "--wrap=none", str(path)],
-                          capture_output=True, text=True, check=True).stdout
+from docx import Document
 
+def docx_text(path):
+    doc = Document(path)
+
+    lines = []
+
+    # Extract paragraphs
+    for paragraph in doc.paragraphs:
+        if paragraph.text.strip():
+            lines.append(paragraph.text)
+
+    # Extract tables
+    for table in doc.tables:
+        for row in table.rows:
+            lines.append(
+                " | ".join(cell.text.strip() for cell in row.cells)
+            )
+
+    return "\n".join(lines)
 
 def load_rag_only():
     answers, current, expected = {}, None, 1
@@ -45,7 +61,7 @@ def load_expected():
     return out
 
 
-LABELS = {  # Match, Partial, No match (manual grading, 20 questions each)
+LABELS = {  
     "RAG only": (0, 6, 14),
     "KG only": (16, 2, 2),
     "KG + RAG": (18, 1, 1),

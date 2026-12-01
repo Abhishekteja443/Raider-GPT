@@ -1,0 +1,225 @@
+{
+ "part1": [
+  {
+   "system": "RAG only",
+   "match": 0,
+   "partial": 6,
+   "no_match": 14,
+   "accuracy_%": 0.0,
+   "lenient_%": 30.0,
+   "weighted_%": 15.0
+  },
+  {
+   "system": "KG only",
+   "match": 16,
+   "partial": 2,
+   "no_match": 2,
+   "accuracy_%": 80.0,
+   "lenient_%": 90.0,
+   "weighted_%": 85.0
+  },
+  {
+   "system": "KG + RAG",
+   "match": 18,
+   "partial": 1,
+   "no_match": 1,
+   "accuracy_%": 90.0,
+   "lenient_%": 95.0,
+   "weighted_%": 92.5
+  }
+ ],
+ "per_question": [
+  {
+   "CQ": "CQ01",
+   "type": "units",
+   "system": "RAG only",
+   "gold_items": 8,
+   "items_given": 3,
+   "correct": 3,
+   "precision": 1.0,
+   "recall": 0.375,
+   "f1": 0.545
+  },
+  {
+   "CQ": "CQ01",
+   "type": "units",
+   "system": "KG + RAG",
+   "gold_items": 8,
+   "items_given": 8,
+   "correct": 8,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "CQ": "CQ04",
+   "type": "schools+depts",
+   "system": "RAG only",
+   "gold_items": 8,
+   "items_given": 4,
+   "correct": 4,
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1": 0.667
+  },
+  {
+   "CQ": "CQ04",
+   "type": "schools+depts",
+   "system": "KG + RAG",
+   "gold_items": 8,
+   "items_given": 11,
+   "correct": 9,
+   "precision": 0.818,
+   "recall": 1.0,
+   "f1": 0.9
+  },
+  {
+   "CQ": "CQ05",
+   "type": "divisions",
+   "system": "RAG only",
+   "gold_items": 6,
+   "items_given": 15,
+   "correct": 2,
+   "precision": 0.133,
+   "recall": 0.333,
+   "f1": 0.19
+  },
+  {
+   "CQ": "CQ05",
+   "type": "divisions",
+   "system": "KG + RAG",
+   "gold_items": 6,
+   "items_given": 14,
+   "correct": 6,
+   "precision": 0.429,
+   "recall": 1.0,
+   "f1": 0.6
+  },
+  {
+   "CQ": "CQ09",
+   "type": "divisions",
+   "system": "RAG only",
+   "gold_items": 6,
+   "items_given": 7,
+   "correct": 3,
+   "precision": 0.429,
+   "recall": 0.5,
+   "f1": 0.462
+  },
+  {
+   "CQ": "CQ09",
+   "type": "divisions",
+   "system": "KG + RAG",
+   "gold_items": 6,
+   "items_given": 6,
+   "correct": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "CQ": "CQ12",
+   "type": "policy numbers",
+   "system": "RAG only",
+   "gold_items": 6,
+   "items_given": 11,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  {
+   "CQ": "CQ12",
+   "type": "policy numbers",
+   "system": "KG + RAG",
+   "gold_items": 6,
+   "items_given": 14,
+   "correct": 6,
+   "precision": 0.429,
+   "recall": 1.0,
+   "f1": 0.6
+  },
+  {
+   "CQ": "CQ14",
+   "type": "policy numbers",
+   "system": "RAG only",
+   "gold_items": 4,
+   "items_given": 5,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  {
+   "CQ": "CQ14",
+   "type": "policy numbers",
+   "system": "KG + RAG",
+   "gold_items": 4,
+   "items_given": 25,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  {
+   "CQ": "CQ17",
+   "type": "dollar values",
+   "system": "RAG only",
+   "gold_items": 24,
+   "items_given": 8,
+   "correct": 7,
+   "precision": 0.875,
+   "recall": 0.292,
+   "f1": 0.438
+  },
+  {
+   "CQ": "CQ17",
+   "type": "dollar values",
+   "system": "KG + RAG",
+   "gold_items": 24,
+   "items_given": 26,
+   "correct": 24,
+   "precision": 0.923,
+   "recall": 1.0,
+   "f1": 0.96
+  },
+  {
+   "CQ": "CQ18",
+   "type": "dollar values",
+   "system": "RAG only",
+   "gold_items": 12,
+   "items_given": 11,
+   "correct": 1,
+   "precision": 0.091,
+   "recall": 0.083,
+   "f1": 0.087
+  },
+  {
+   "CQ": "CQ18",
+   "type": "dollar values",
+   "system": "KG + RAG",
+   "gold_items": 12,
+   "items_given": 14,
+   "correct": 12,
+   "precision": 0.857,
+   "recall": 1.0,
+   "f1": 0.923
+  }
+ ],
+ "summary": [
+  {
+   "system": "RAG only",
+   "questions": 8,
+   "macro_precision": 0.441,
+   "macro_recall": 0.26,
+   "macro_f1": 0.299
+  },
+  {
+   "system": "KG + RAG",
+   "questions": 8,
+   "macro_precision": 0.682,
+   "macro_recall": 0.875,
+   "macro_f1": 0.748
+  }
+ ]
+}

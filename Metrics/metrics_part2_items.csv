@@ -1,0 +1,183 @@
+CQ,system,item,correct
+CQ01,RAG only,College of Science and Mathematics,True
+CQ01,RAG only,"College of Health, Education, and Human Services",True
+CQ01,RAG only,"Boonshoft School of Medicine (part of the College of Health, Education, and Human Services)",True
+CQ01,KG + RAG,Raj Soin College of Business,True
+CQ01,KG + RAG,College of Engineering and Computer Science,True
+CQ01,KG + RAG,"College of Health, Education, and Human Services",True
+CQ01,KG + RAG,College of Liberal Arts,True
+CQ01,KG + RAG,College of Science and Mathematics,True
+CQ01,KG + RAG,Boonshoft School of Medicine,True
+CQ01,KG + RAG,School of Graduate Studies,True
+CQ01,KG + RAG,Lake Campus,True
+CQ04,RAG only,School of Nursing,True
+CQ04,RAG only,Professional Psychology,True
+CQ04,RAG only,Social Work and Human Services,True
+CQ04,RAG only,Education and Leadership,True
+CQ04,KG + RAG,School of Education and Leadership,True
+CQ04,KG + RAG,School of Health and Exercise Sciences,True
+CQ04,KG + RAG,School of Nursing,True
+CQ04,KG + RAG,School of Professional Psychology,True
+CQ04,KG + RAG,School of Social Work and Human Services,True
+CQ04,KG + RAG,Leadership Studies in Education and Organizations Department,True
+CQ04,KG + RAG,Teacher Education Department,True
+CQ04,KG + RAG,Department of Health and Exercise Science,False
+CQ04,KG + RAG,Department of Nursing,False
+CQ04,KG + RAG,Human Services Department,True
+CQ04,KG + RAG,Social Work Department,True
+CQ05,RAG only,Accreditation,True
+CQ05,RAG only,Campus and Facilities,False
+CQ05,RAG only,Colleges and Departments,False
+CQ05,RAG only,Faculty Affairs,True
+CQ05,RAG only,Priorities & Initiatives,False
+CQ05,RAG only,University Policy Series 4000,False
+CQ05,RAG only,Academic Advising,False
+CQ05,RAG only,Computing and Telecommunication Services,False
+CQ05,RAG only,University Libraries,False
+CQ05,RAG only,Academic Advising and Success Centers,False
+CQ05,RAG only,Student Consumer Information,False
+CQ05,RAG only,University Writing Center,False
+CQ05,RAG only,University Honors Program,False
+CQ05,RAG only,University Libraries' Interlibrary Loan Service,False
+CQ05,RAG only,University's Center for Teaching Excellence,False
+CQ05,KG + RAG,Academic Affairs,True
+CQ05,KG + RAG,Adult and Online Learning,True
+CQ05,KG + RAG,Accreditation and Assessment,True
+CQ05,KG + RAG,Faculty Affairs,True
+CQ05,KG + RAG,Curricular and Strategic Initiatives,True
+CQ05,KG + RAG,Research and Innovation,True
+CQ05,KG + RAG,Raj Soin College of Business,False
+CQ05,KG + RAG,College of Engineering and Computer Science,False
+CQ05,KG + RAG,Graduate School,False
+CQ05,KG + RAG,"College of Health, Education, and Human Services",False
+CQ05,KG + RAG,Lake Campus,False
+CQ05,KG + RAG,College of Liberal Arts,False
+CQ05,KG + RAG,Boonshoft School of Medicine,False
+CQ05,KG + RAG,College of Science and Mathematics,False
+CQ09,RAG only,Academic Affairs Division,True
+CQ09,RAG only,Assessment and Accreditation Division,True
+CQ09,RAG only,Curriculum Development and Assessment Division,False
+CQ09,RAG only,Faculty Affairs Division,True
+CQ09,RAG only,Graduate Education Division,False
+CQ09,RAG only,Institutional Research Division,False
+CQ09,RAG only,Office of the Registrar Division,False
+CQ09,KG + RAG,Academic Affairs,True
+CQ09,KG + RAG,Faculty Affairs,True
+CQ09,KG + RAG,Research and Innovation,True
+CQ09,KG + RAG,Adult and Online Learning,True
+CQ09,KG + RAG,Accreditation and Assessment,True
+CQ09,KG + RAG,Curricular and Strategic Initiatives,True
+CQ12,RAG only,12030,False
+CQ12,RAG only,13000,False
+CQ12,RAG only,14000,False
+CQ12,RAG only,4001,False
+CQ12,RAG only,4002,False
+CQ12,RAG only,4003,False
+CQ12,RAG only,4102,False
+CQ12,RAG only,4103,False
+CQ12,RAG only,4200,False
+CQ12,RAG only,6100,False
+CQ12,RAG only,6200,False
+CQ12,KG + RAG,14510,True
+CQ12,KG + RAG,3010,True
+CQ12,KG + RAG,3404,False
+CQ12,KG + RAG,3405,False
+CQ12,KG + RAG,3410,False
+CQ12,KG + RAG,3420,True
+CQ12,KG + RAG,3430,True
+CQ12,KG + RAG,3435,False
+CQ12,KG + RAG,3710,True
+CQ12,KG + RAG,3720,True
+CQ12,KG + RAG,5220,False
+CQ12,KG + RAG,5240,False
+CQ12,KG + RAG,5250,False
+CQ12,KG + RAG,5270,False
+CQ14,RAG only,14000,False
+CQ14,RAG only,3035,False
+CQ14,RAG only,4001,False
+CQ14,RAG only,4103,False
+CQ14,RAG only,6100,False
+CQ14,KG + RAG,11210,False
+CQ14,KG + RAG,1130,False
+CQ14,KG + RAG,12210,False
+CQ14,KG + RAG,12220,False
+CQ14,KG + RAG,1235,False
+CQ14,KG + RAG,12350,False
+CQ14,KG + RAG,12500,False
+CQ14,KG + RAG,12700,False
+CQ14,KG + RAG,12800,False
+CQ14,KG + RAG,12810,False
+CQ14,KG + RAG,12820,False
+CQ14,KG + RAG,12900,False
+CQ14,KG + RAG,13650,False
+CQ14,KG + RAG,20100,False
+CQ14,KG + RAG,20200,False
+CQ14,KG + RAG,20250,False
+CQ14,KG + RAG,20300,False
+CQ14,KG + RAG,20350,False
+CQ14,KG + RAG,20400,False
+CQ14,KG + RAG,20500,False
+CQ14,KG + RAG,20600,False
+CQ14,KG + RAG,20800,False
+CQ14,KG + RAG,21200,False
+CQ14,KG + RAG,7240,False
+CQ14,KG + RAG,7410,False
+CQ17,RAG only,"1,188",True
+CQ17,RAG only,"5,346",False
+CQ17,RAG only,546,True
+CQ17,RAG only,"6,085",True
+CQ17,RAG only,"7,580",True
+CQ17,RAG only,700,True
+CQ17,RAG only,"8,656",True
+CQ17,RAG only,800,True
+CQ17,KG + RAG,"1,038",True
+CQ17,KG + RAG,"1,039",True
+CQ17,KG + RAG,"1,188",True
+CQ17,KG + RAG,"1,288",True
+CQ17,KG + RAG,"1,676",True
+CQ17,KG + RAG,"10,068",True
+CQ17,KG + RAG,"11,213",True
+CQ17,KG + RAG,"11,431",True
+CQ17,KG + RAG,"12,824",True
+CQ17,KG + RAG,"13,900",True
+CQ17,KG + RAG,"18,048",True
+CQ17,KG + RAG,"24,465",True
+CQ17,KG + RAG,"32,619",True
+CQ17,KG + RAG,"4,722",True
+CQ17,KG + RAG,"40,761",True
+CQ17,KG + RAG,426,True
+CQ17,KG + RAG,"48,915",True
+CQ17,KG + RAG,492,False
+CQ17,KG + RAG,"5,346",False
+CQ17,KG + RAG,546,True
+CQ17,KG + RAG,"6,085",True
+CQ17,KG + RAG,"7,580",True
+CQ17,KG + RAG,700,True
+CQ17,KG + RAG,"8,656",True
+CQ17,KG + RAG,800,True
+CQ17,KG + RAG,918,True
+CQ18,RAG only,"1,000",False
+CQ18,RAG only,"1,200",False
+CQ18,RAG only,"16,925",False
+CQ18,RAG only,"18,820",False
+CQ18,RAG only,300,False
+CQ18,RAG only,500,False
+CQ18,RAG only,"6,085",True
+CQ18,RAG only,"6,885",False
+CQ18,RAG only,"7,580",False
+CQ18,RAG only,"9,340",False
+CQ18,RAG only,"9,480",False
+CQ18,KG + RAG,"11,431",True
+CQ18,KG + RAG,"11,659.50",True
+CQ18,KG + RAG,"12,637",True
+CQ18,KG + RAG,"17,005.50",True
+CQ18,KG + RAG,"2,000",True
+CQ18,KG + RAG,"2,878",True
+CQ18,KG + RAG,"23,319",True
+CQ18,KG + RAG,233.50,True
+CQ18,KG + RAG,"34,011",True
+CQ18,KG + RAG,463,True
+CQ18,KG + RAG,492,False
+CQ18,KG + RAG,"5,346",False
+CQ18,KG + RAG,"6,085",True
+CQ18,KG + RAG,"6,318.50",True

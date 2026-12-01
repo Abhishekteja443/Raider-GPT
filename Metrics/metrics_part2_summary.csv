@@ -1,0 +1,3 @@
+system,questions,macro_precision,macro_recall,macro_f1
+RAG only,8,0.441,0.26,0.299
+KG + RAG,8,0.682,0.875,0.748
